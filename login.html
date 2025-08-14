@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Iniciar sesión</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="estilos.css">
+  <style>
+    form{max-width:420px;margin:20px auto;border:1px solid #ddd;border-radius:10px;padding:18px;background:#fff}
+    label{display:block;margin:10px 0 4px}
+    input{width:100%;padding:10px;border:1px solid #ccc;border-radius:8px}
+    .hint{font-size:.9rem;color:#666;margin:4px 0 10px}
+    button{padding:10px 14px;border:none;border-radius:8px;background:#800000;color:#fff;cursor:pointer}
+  </style>
+</head>
+<body>
+  <nav class="nav" aria-label="Navegación principal">
+    <a href="index.html">Inicio</a>
+    <a href="registrarse.html">Registrarse</a>
+    <a href="login.html" aria-current="page">Iniciar sesión</a>
+    <a href="mas-vendidos.html">Más vendidos</a>
+      <a href="examenes.html">Exámenes</a>
+  </nav>
+
+  <main class="container">
+    <h1>Iniciar sesión</h1>
+    <form aria-label="Formulario de inicio de sesión (maqueta)">
+      <label for="idusuario">IDUsuario</label>
+      <input id="idusuario" type="text" placeholder="Ej. 0000">
+
+      <label for="pass">Contraseña</label>
+      <input id="pass" type="password" placeholder="••••••••">
+
+      <div class="hint">En el sistema real se valida en servidor, se usa PDO y se inicia sesión para mostrar el menú según ES/CE.</div>
+
+      <button type="button">Entrar (maqueta)</button>
+    </form>
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="address">Av. Independencia No. 345, Alcaldía Tlalpan, C.P. 14350, CDMX</div>
+      <small>© UnaDM</small>
+    </div>
+  </footer>
+</body>
+</html>
